@@ -1,0 +1,56 @@
+{
+ "designs": [
+  "D0",
+  "D1",
+  "D2",
+  "D3",
+  "D5",
+  "D2@month",
+  "D3@month",
+  "D5@month",
+  "D2@week",
+  "D3@week",
+  "D5@week",
+  "D2@day",
+  "D3@day",
+  "D5@day"
+ ],
+ "margin": 2.0,
+ "splits": [
+  {
+   "split": 0,
+   "train_end": "2020-06-30",
+   "users": 3052,
+   "lines": 193550,
+   "gcap": 59.95
+  },
+  {
+   "split": 1,
+   "train_end": "2020-12-31",
+   "users": 3373,
+   "lines": 202661,
+   "gcap": 58.56
+  },
+  {
+   "split": 2,
+   "train_end": "2021-06-30",
+   "users": 3550,
+   "lines": 211459,
+   "gcap": 59.95
+  },
+  {
+   "split": 3,
+   "train_end": "2021-12-31",
+   "users": 3657,
+   "lines": 197349,
+   "gcap": 59.9
+  },
+  {
+   "split": 4,
+   "train_end": "2022-06-30",
+   "users": 3649,
+   "lines": 209732,
+   "gcap": 58.98
+  }
+ ]
+}

@@ -1,0 +1,60 @@
+{
+ "designs": [
+  "D0",
+  "D1",
+  "D2",
+  "D3",
+  "D4",
+  "D5",
+  "D2@month",
+  "D3@month",
+  "D4@month",
+  "D5@month",
+  "D2@week",
+  "D3@week",
+  "D4@week",
+  "D5@week",
+  "D2@day",
+  "D3@day",
+  "D4@day",
+  "D5@day"
+ ],
+ "margin": 2.0,
+ "splits": [
+  {
+   "split": 0,
+   "train_end": "2017-06-30",
+   "users": 2083,
+   "lines": 238740,
+   "gcap": 5.99
+  },
+  {
+   "split": 1,
+   "train_end": "2017-07-31",
+   "users": 2085,
+   "lines": 235941,
+   "gcap": 5.995
+  },
+  {
+   "split": 2,
+   "train_end": "2017-08-31",
+   "users": 2080,
+   "lines": 235787,
+   "gcap": 5.99
+  },
+  {
+   "split": 3,
+   "train_end": "2017-09-30",
+   "users": 2088,
+   "lines": 238507,
+   "gcap": 6.06
+  },
+  {
+   "split": 4,
+   "train_end": "2017-10-31",
+   "users": 2098,
+   "lines": 245522,
+   "gcap": 6.14
+  }
+ ]
+}

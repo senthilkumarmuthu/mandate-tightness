@@ -1,0 +1,67 @@
+{
+ "marketplace": {
+  "inner_train_end": "2020-12-30",
+  "test_end": "2021-06-30",
+  "users": 2691,
+  "lines": 188394,
+  "D2_false_block": 0.5835376922831937,
+  "D3_false_block_by_margin": {
+   "1.0": 0.7033451171481045,
+   "1.25": 0.6588638703992696,
+   "1.5": 0.6366073229508371,
+   "2.0": 0.6140057538987441
+  },
+  "chosen_margin": 2.0,
+  "rule_met": false,
+  "inner_months": 6,
+  "n_categories": 1824
+ },
+ "grocery": {
+  "inner_train_end": "2017-04-30",
+  "test_end": "2017-06-30",
+  "users": 1957,
+  "lines": 236055,
+  "D2_false_block": 0.3526381563618648,
+  "D3_false_block_by_margin": {
+   "1.0": 0.4711867996865137,
+   "1.25": 0.4172459808095571,
+   "1.5": 0.39006163817754336,
+   "2.0": 0.36730846624727287
+  },
+  "chosen_margin": 2.0,
+  "rule_met": true,
+  "inner_months": 2,
+  "n_categories": 2068
+ },
+ "apparel": {
+  "inner_train_end": "2018-12-31",
+  "test_end": "2019-03-31",
+  "users": 1651,
+  "lines": 35841,
+  "D2_false_block": 0.38076504561814684,
+  "D3_false_block_by_margin": {
+   "1.0": 0.5384057364470858,
+   "1.25": 0.4932898077620602,
+   "1.5": 0.4477274629614129,
+   "2.0": 0.4089450629167713
+  },
+  "chosen_margin": 2.0,
+  "rule_met": false,
+  "inner_months": 3,
+  "n_categories": 103
+ },
+ "marketplace_rerun": {
+  "inner_train_end": "2019-12-30",
+  "test_end": "2020-06-30",
+  "users": 2092,
+  "D2_false_block": 0.6337055729368868,
+  "D3_false_block_by_margin": {
+   "1.0": 0.7453546172174138,
+   "1.25": 0.7045452815395038,
+   "1.5": 0.6835658879322813,
+   "2.0": 0.6624114123029375
+  },
+  "chosen_margin": 2.0,
+  "rule_met": false
+ }
+}
