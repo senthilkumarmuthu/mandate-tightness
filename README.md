@@ -4,6 +4,16 @@ Code, aggregate results and study plan for:
 
 > Muthu SK. How tight should a shopping mandate be? Measuring the friction and protection of payment controls for AI shopping agents on real purchase histories. Manuscript submitted to PLOS ONE, 2026.
 
+## How to cite
+
+If you use the code, the results or the study plan, please cite:
+
+> Muthu, S. K. (2026). *Mandate tightness for AI shopping agents: code, aggregate results and study plan* [Computer software and data]. Zenodo. https://doi.org/10.5281/zenodo.24600743
+
+This DOI always points to the latest version. The exact version supporting the manuscript is v1.0.1, https://doi.org/10.5281/zenodo.24601214. Please also cite the paper; its reference will be added here once it is published. GitHub's "Cite this repository" button gives the same citation (from `CITATION.cff`).
+
+Code is MIT licensed; aggregate results, the study plan and documentation are CC BY 4.0, which requires attribution (see `LICENSE`).
+
 The study replays the real purchase histories of 11,746 customers (marketplace, grocery, apparel) through spending, price, category, manufacturer and product-list mandates, and measures how many real purchases each design blocks and how many synthetic and language-model agent mistakes it catches.
 
 ## Contents
@@ -33,4 +43,4 @@ Code: MIT. Results and documentation: CC BY 4.0.
 
 ## Citation
 
-See `CITATION.cff`.
+See "How to cite" above and `CITATION.cff`.
