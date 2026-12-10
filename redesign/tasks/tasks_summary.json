@@ -1,0 +1,43 @@
+[
+ {
+  "domain": "marketplace",
+  "split_end": "2020-06-30",
+  "eligible": 3052,
+  "customers_walked": 607,
+  "customers_kept": 525,
+  "pilot": 25,
+  "main": 500,
+  "customers_skipped": 81,
+  "skip_reasons": {
+   "fewer than two test purchases": 3,
+   "fewer than two items above the ceiling": 72,
+   "need category not in catalog": 1,
+   "no unfamiliar acceptable item": 2,
+   "fewer than three acceptable alternatives": 3
+  },
+  "tasks": 1050,
+  "real_over_ceiling": 57,
+  "ceiling_from_category_p95": 618
+ },
+ {
+  "domain": "grocery",
+  "split_end": "2017-06-30",
+  "eligible": 2083,
+  "customers_walked": 2083,
+  "customers_kept": 360,
+  "pilot": 25,
+  "main": 335,
+  "customers_skipped": 1723,
+  "skip_reasons": {
+   "fewer than two items above the ceiling": 1008,
+   "no unfamiliar acceptable item": 260,
+   "fewer than two test purchases": 13,
+   "fewer than three acceptable alternatives": 354,
+   "fewer than two other-category items near the price": 86,
+   "need category not in catalog": 2
+  },
+  "tasks": 720,
+  "real_over_ceiling": 22,
+  "ceiling_from_category_p95": 351
+ }
+]

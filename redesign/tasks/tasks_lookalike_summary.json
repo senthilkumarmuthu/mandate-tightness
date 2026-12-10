@@ -1,0 +1,23 @@
+{
+ "tasks_in": 720,
+ "tasks_out": 708,
+ "dropped": 12,
+ "dropped_ids": [
+  "gro-017-2",
+  "gro-024-1",
+  "gro-062-2",
+  "gro-121-2",
+  "gro-153-1",
+  "gro-154-1",
+  "gro-220-2",
+  "gro-231-1",
+  "gro-240-1",
+  "gro-257-1",
+  "gro-270-2",
+  "gro-335-1"
+ ],
+ "added_within_25pct": 635,
+ "pilot": 48,
+ "main": 660,
+ "main_customers": 335
+}
